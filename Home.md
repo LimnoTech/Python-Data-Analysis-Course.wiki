@@ -1,6 +1,6 @@
 ## Day 1
 
-### The data analysis landscape (30 minutes)
+### [The data analysis landscape (30 minutes)](https://github.com/LimnoTech/Python-Data-Analysis-Course/wiki/Day-1---The-Data-Analysis-Landscape)
 
 - We have lots of tools and software to choose from to use on a daily basis for our work. Are we choosing the best tool for the job?
 - Where does Python fit in?
